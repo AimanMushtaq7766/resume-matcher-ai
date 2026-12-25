@@ -40,3 +40,12 @@ City is not an input to it. Results on this data say nothing about real hiring.
 The generator uses a local `random.Random(seed)`, fixed dates, sorted JSON keys
 and LF line endings. Tests check that two separate processes give identical
 bytes and that the committed files match the generator.
+## Windows (Git Bash) Setup
+
+Run the following commands in Git Bash from the project folder:
+
+python -m venv .venv
+source .venv/Scripts/activate
+python -m pip install -r requirements.txt
+python -m matcher.data_gen
+python -m pytest -q
